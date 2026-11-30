@@ -1,9 +1,9 @@
 # FTSE 250 Value Screen
 
 A ranked value screen of 119 non-financial FTSE 250 companies, built in Excel on
-Compustat Global data from WRDS, with investment memos and price targets for
-the top three. Princes Group is published; Rank Group and Trainline are in
-progress.
+Compustat Global data from WRDS, with investment memos and price targets on
+individual companies. Published so far: Princes Group (screen rank 1) and
+Clarkson (rank 68). Rank Group and Trainline are in progress.
 
 Prices as at 30 September 2026. Constituents as at the 9 October 2026 review.
 
@@ -29,11 +29,12 @@ Full ranking: [output/screen_2026-09-30.csv](output/screen_2026-09-30.csv)
 
 ## Price targets
 
-| Company | Memo date | Rating | Price then | Target | Upside | Memo |
-|---|---|---|---:|---:|---:|---|
-| Princes Group (PRN) | 16 Nov 2026 | Hold | 387.5p | 418p | +8% | [PDF](theses/PRN_Princes-Group_2026-11-16.pdf) |
-| Rank Group (RNK) | | | | | | In progress |
-| Trainline (TRN) | | | | | | In progress |
+| Company | Screen rank | Memo date | Rating | Price then | Target | Upside | Memo |
+|---|---:|---|---|---:|---:|---:|---|
+| Clarkson (CKN) | 68 | 27 Nov 2026 | Sell | 4,532p | 3,282p | -28% | [PDF](theses/CKN_Clarkson_2026-11-27.pdf) |
+| Princes Group (PRN) | 1 | 16 Nov 2026 | Hold | 387.5p | 418p | +8% | [PDF](theses/PRN_Princes-Group_2026-11-16.pdf) |
+| Rank Group (RNK) | 2 | | | | | | In progress |
+| Trainline (TRN) | 3 | | | | | | In progress |
 
 Rating rule: Buy above +20% upside to target, Sell below -15%, Hold in between.
 Every target and its outcome: [price-targets.md](price-targets.md)
